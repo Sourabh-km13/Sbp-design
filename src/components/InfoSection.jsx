@@ -102,6 +102,7 @@ export default function InfoSection() {
                   src={service.img}
                   alt={service.title}
                   className="w-full h-64 object-cover"
+                  loading="lazy"
                 />
                 <div className="p-6">
                   <h4 className="text-2xl font-pacifico-regular font-semibold text-pink-300 mb-2">

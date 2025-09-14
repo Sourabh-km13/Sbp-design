@@ -1,3 +1,4 @@
+import AboutSection from "../components/AboutSection";
 import Footer from "../components/Footer/Footer";
 
 import HomeSection from "../components/HomeSection";
@@ -9,6 +10,7 @@ export default function HomePage(){
     
         <HomeSection/>
         <InfoSection/>
+        <AboutSection/>
         <Footer/>
     </>
     )
