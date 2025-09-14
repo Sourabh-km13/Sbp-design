@@ -8,9 +8,9 @@ export default function HomeSection() {
       <nav className="flex justify-between items-center p-6 bg-black/30 backdrop-blur-md fixed top-0 w-full z-50">
         <h1 className="text-2xl font-pacifico-regular font-bold text-pink-400">Sakshi Beauty Parlour</h1>
         <div className="space-x-6 text-lg">
-          <a href="#services" className="hover:text-pink-400">Services</a>
-          <a href="#contact" className="hover:text-pink-400">Contact</a>
-          <a href="#about" className="hover:text-pink-400">About</a>
+          <a href="#services" className="hover:text-pink-400 transition-colors duration-200">Services</a>
+          <a href="#contact" className="hover:text-pink-400 transition-colors duration-200">Contact</a>
+          <a href="#about" className="hover:text-pink-400 transition-colors duration-200">About</a>
         </div>
       </nav>
 
@@ -28,7 +28,7 @@ export default function HomeSection() {
           <motion.img
             src="/HeroSec.jpg"
             alt="bridal"
-            className="w-36 h-36 object-cover rounded-3xl shadow-xl origin-top"
+            className="w-20 h-20 md:w-36 md:h-36 object-cover rounded-3xl shadow-xl origin-top"
             animate={{ rotate: [-5, 5, -5] }}
             transition={{
               duration: 4,

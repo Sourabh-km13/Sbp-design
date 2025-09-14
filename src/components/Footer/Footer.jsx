@@ -1,4 +1,4 @@
-import Locator from "./Locator";
+
 import {
   FaFacebookF,
   FaInstagram,
@@ -18,10 +18,9 @@ export default function Footer() {
 
               width="400"
               height="300"
-              style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
-              className="rounded-lg shadow-lg"
+              className="rounded-lg shadow-lg border-2 border-white hover:border-pink-400 transition-colors duration-200"
             ></iframe>
           </div>
 
@@ -32,10 +31,10 @@ export default function Footer() {
             <p className="mb-2">📞 Phone: +91 9876543210</p>
             <p className="mb-4">✉️ Email: contact@sakshibeauty.in</p>
             <div className="flex space-x-6 text-xl">
-              <a href="#" className="hover:text-pink-400"><FaEnvelope/></a>
-              <a href="#" className="hover:text-pink-400"><FaFacebookF/></a>
-              <a href="#" className="hover:text-pink-400"><FaInstagram/></a>
-              <a href="#" className="hover:text-pink-400"><FaTwitter/></a>
+              <a href="#" className="hover:text-pink-400 transition-colors duration-200"><FaEnvelope/></a>
+              <a href="#" className="hover:text-pink-400 transition-colors duration-200"><FaFacebookF/></a>
+              <a href="#" className="hover:text-pink-400 transition-colors duration-200"><FaInstagram/></a>
+              <a href="#" className="hover:text-pink-400 transition-colors duration-200"><FaTwitter/></a>
             </div>
           </div>
         </div>

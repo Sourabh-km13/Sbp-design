@@ -1,6 +1,44 @@
 import { motion } from "framer-motion"
+import BridalImg from "../assets/BridalMakeup.jpeg"
 
 export default function InfoSection() {
+  const services = [
+    {
+      title: "Bridal Makeup",
+      desc: "Transform your special day with flawless bridal makeup crafted to suit your style and personality. We ensure a radiant look that lasts through every ceremony.",
+      img: BridalImg,
+    },
+    {
+      title: "Hair Styling",
+      desc: "Trendy cuts, smooth blowouts, or intricate braids — our hairstyling services add glam to your look while maintaining hair health.",
+      img: "https://source.unsplash.com/400x300/?hair,salon",
+    },
+    {
+      title: "Skin Care",
+      desc: "Rejuvenate with facials, clean-ups, and treatments that restore your skin’s natural glow using premium organic products.",
+      img: "https://source.unsplash.com/400x300/?spa,skincare",
+    },
+    {
+      title: "Nail Art",
+      desc: "From elegant French tips to creative gel art, our nail services keep your hands looking chic and stylish.",
+      img: "https://source.unsplash.com/400x300/?nails,beauty",
+    },
+    {
+      title: "Spa Therapy",
+      desc: "Relax and unwind with our soothing spa treatments that combine luxury and therapeutic benefits.",
+      img: "https://source.unsplash.com/400x300/?spa,massage",
+    },
+    {
+      title: "Party Makeup",
+      desc: "Be the star of any event with our quick and glamorous party makeup services tailored to your preferences.",
+      img: "https://source.unsplash.com/400x300/?party,makeup",
+    },
+    {
+      title: "Hair Coloring",
+      desc: "Express yourself with vibrant hair colors, subtle highlights, or balayage styles crafted by our professionals.",
+      img: "https://source.unsplash.com/400x300/?haircolor,dye",
+    },
+  ];
   return (
     <>
     {/* Services Section */}
@@ -63,7 +101,7 @@ export default function InfoSection() {
                 <img
                   src={service.img}
                   alt={service.title}
-                  className="w-full h-48 object-cover"
+                  className="w-full h-64 object-cover"
                 />
                 <div className="p-6">
                   <h4 className="text-2xl font-pacifico-regular font-semibold text-pink-300 mb-2">
