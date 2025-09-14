@@ -18,7 +18,7 @@ export default function HomeSection() {
       <section className="relative h-screen flex flex-col justify-center items-center text-center overflow-hidden">
         {/* Background gradient */}
         <div className="absolute inset-0 bg-gradient-to-b from-pink-500/20 via-black/50 to-black z-0" />
-
+      
         
         <div className="absolute bottom-20 right-12 flex flex-col items-center">
           {/* Rope/Line */}
@@ -28,7 +28,7 @@ export default function HomeSection() {
           <motion.img
             src="/HeroSec.jpg"
             alt="bridal"
-            className="w-20 h-20 md:w-36 md:h-36 object-cover rounded-3xl shadow-xl origin-top"
+            className="w-20 h-20 md:w-36 md:h-36 border-4 border-pink-300/30 rounded-full shadow-[0_0_40px_rgba(236,72,153,0.6)] origin-top"
             animate={{ rotate: [-5, 5, -5] }}
             transition={{
               duration: 4,
