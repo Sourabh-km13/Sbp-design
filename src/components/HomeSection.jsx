@@ -1,96 +1,66 @@
-import { motion } from "framer-motion";
-import { Swiper, SwiperSlide } from "swiper/react";
-import { Autoplay } from "swiper/modules";
-import "swiper/css";
-
-const textVariant = {
-  hidden: { opacity: 0, y: 50 },
-  visible: (i) => ({
-    opacity: 1,
-    y: 0,
-    transition: {
-      delay: i * 0.15, // delay each letter
-      duration: 0.6,
-      ease: "easeOut",
-    },
-  }),
-};
-
-function AnimatedText({ text, delayOffset = 0 }) {
-  return (
-    <h1 className="text-[5rem] font-extrabold leading-tight text-pink-300 drop-shadow-lg flex">
-      {text.split("").map((char, i) => (
-        <motion.span
-          key={i}
-          custom={i + delayOffset}
-          initial="hidden"
-          animate="visible"
-          variants={textVariant}
-        >
-          {char}
-        </motion.span>
-      ))}
-    </h1>
-  );
-}
+import { motion } from "framer-motion"
 
 export default function HomeSection() {
   return (
-    <div className="w-full h-screen flex flex-col bg-gradient-to-r from-black via-pink-900 to-black text-white">
+    <>
+
       {/* Navbar */}
-      <nav className="w-full flex justify-between items-center px-8 py-4 bg-black/50 fixed top-0 z-50">
-        <div className="text-2xl font-bold text-pink-400">🚗 Mort</div>
-        <div className="flex gap-6 items-center text-lg">
-          <button className="hover:text-pink-400 transition">Home</button>
-          <button className="hover:text-pink-400 transition">Services</button>
-          <button className="hover:text-pink-400 transition">About</button>
-          <button className="bg-pink-600 px-5 py-2 rounded-lg hover:bg-pink-700 transition">
-            Contact
-          </button>
+      <nav className="flex justify-between items-center p-6 bg-black/30 backdrop-blur-md fixed top-0 w-full z-50">
+        <h1 className="text-2xl font-pacifico-regular font-bold text-pink-400">Sakshi Beauty Parlour</h1>
+        <div className="space-x-6 text-lg">
+          <a href="#services" className="hover:text-pink-400">Services</a>
+          <a href="#contact" className="hover:text-pink-400">Contact</a>
+          <a href="#about" className="hover:text-pink-400">About</a>
         </div>
       </nav>
 
-      {/* Main Content */}
-      <div className="flex flex-1 mt-20">
-        {/* Left Side - Smooth Reveal */}
-        <div className="w-1/2 flex flex-col justify-center items-center gap-4">
-          <AnimatedText text="Mort" />
-          <AnimatedText text="Garages" delayOffset={5} />
-          <AnimatedText text="India" delayOffset={12} />
+      {/* Hero Section */}
+      <section className="relative h-screen flex flex-col justify-center items-center text-center overflow-hidden">
+        {/* Background gradient */}
+        <div className="absolute inset-0 bg-gradient-to-b from-pink-500/20 via-black/50 to-black z-0" />
+
+        
+        <div className="absolute bottom-20 right-12 flex flex-col items-center">
+          {/* Rope/Line */}
+          <div className="w-[1px] h-200 md:w-0.5 bg-pink-950"></div>
+
+          {/* Swinging Image */}
+          <motion.img
+            src="/HeroSec.jpg"
+            alt="bridal"
+            className="w-36 h-36 object-cover rounded-3xl shadow-xl origin-top"
+            animate={{ rotate: [-5, 5, -5] }}
+            transition={{
+              duration: 4,
+              repeat: Infinity,
+              ease: "easeInOut",
+            }}
+          />
         </div>
 
-        {/* Right Side - Carousel */}
-        <div className="w-1/2 h-full">
-          <Swiper
-            modules={[Autoplay]}
-            autoplay={{ delay: 3000, disableOnInteraction: false }}
-            loop={true}
-            className="w-full h-full rounded-l-2xl overflow-hidden shadow-2xl"
-          >
-            <SwiperSlide>
-              <img
-                src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d"
-                alt="Car 1"
-                className="w-full h-full object-cover"
-              />
-            </SwiperSlide>
-            <SwiperSlide>
-              <img
-                src="https://images.unsplash.com/photo-1549924231-f129b911e442"
-                alt="Car 2"
-                className="w-full h-full object-cover"
-              />
-            </SwiperSlide>
-            <SwiperSlide>
-              <img
-                src="https://images.unsplash.com/photo-1613130859943-7d30c71e6a25"
-                alt="Car 3"
-                className="w-full h-full object-cover"
-              />
-            </SwiperSlide>
-          </Swiper>
-        </div>
-      </div>
-    </div>
-  );
+
+        {/* Main Heading */}
+        <motion.h2
+          initial={{ y: 50, opacity: 0 }}
+          animate={{ y: 0, opacity: 1 }}
+          transition={{ duration: 1, ease: "easeOut" }}
+          className="text-6xl md:text-7xl font-pacifico-regular text-pink-300 drop-shadow-2xl z-10"
+        >
+          Discover Your True Beauty
+        </motion.h2>
+
+        {/* Subtext with reveal */}
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ delay: 0.8, duration: 1 }}
+          className="mt-6 p-2 text-lg md:text-xl max-w-2xl text-gray-200 z-10"
+        >
+          At <span className="font-pacifico-regular text-pink-400 font-semibold">Sakshi Beauty Parlour</span>,
+          we blend artistry and care to bring out the best in you. From bridal makeovers
+          to everyday pampering, our team ensures you shine with confidence.
+        </motion.p>
+      </section>
+    </>
+  )
 }

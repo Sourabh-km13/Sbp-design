@@ -9,58 +9,36 @@ import {
 
 export default function Footer() {
   return (
-    <footer className="w-full bg-gradient-to-r from-red-900 via-pink-900 to-black text-white py-16 px-8">
-      <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-start">
-        
-        {/* Left - Map */}
-        <div className="flex flex-col gap-4  bg-black/40 backdrop-blur-md showdow-lg rounded-2xl p-8">
-          <h3 className="text-2xl font-semibold mb-2 text-pink-400">Find Us</h3>
-          <Locator />
-        </div>
+      <footer id="contact" className="bg-black/50 backdrop-blur-md py-16 relative z-10">
+        <div className="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 px-6 items-center">
+          {/* Map */}
+          <div className="flex justify-center">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3445.4598900432134!2d77.97671607577844!3d30.280966774805435!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39092b168d28677b%3A0x2281423386cef7d0!2sSakshi%20Beauty%20Parlour!5e0!3m2!1sen!2sin!4v1757484590861!5m2!1sen!2sin" 
 
-        {/* Right - Contact Info with Dark Glass Effect */}
-        <div className="flex flex-col justify-between h-full bg-black/40 backdrop-blur-md p-8 rounded-2xl shadow-lg">
-          <div>
-            <h3 className="text-2xl font-semibold text-pink-400 mb-6">Contact Us</h3>
-            <div className="space-y-4 text-gray-200">
-              <p className="flex items-center gap-3">
-                <FaPhone className="text-pink-500" /> +91 98765 43210
-              </p>
-              <p className="flex items-center gap-3">
-                <FaEnvelope className="text-pink-500" /> info@mortgarages.in
-              </p>
-              <p>123 Garage Street, New Delhi, India</p>
+              width="400"
+              height="300"
+              style={{ border: 0 }}
+              allowFullScreen=""
+              loading="lazy"
+              className="rounded-lg shadow-lg"
+            ></iframe>
+          </div>
+
+          {/* Contact Info */}
+          <div className="text-left flex flex-col justify-between h-full">
+            <h4 className="text-3xl font-bold text-pink-400 mb-4">Contact Us</h4>
+            <p className="mb-2">📍 Address: Sakshi Beauty Parlour, Chandrabani , Dehradun</p>
+            <p className="mb-2">📞 Phone: +91 9876543210</p>
+            <p className="mb-4">✉️ Email: contact@sakshibeauty.in</p>
+            <div className="flex space-x-6 text-xl">
+              <a href="#" className="hover:text-pink-400"><FaEnvelope/></a>
+              <a href="#" className="hover:text-pink-400"><FaFacebookF/></a>
+              <a href="#" className="hover:text-pink-400"><FaInstagram/></a>
+              <a href="#" className="hover:text-pink-400"><FaTwitter/></a>
             </div>
           </div>
-
-          {/* Social Links aligned at bottom */}
-          <div className="flex gap-5 mt-10">
-            <a
-              href="#"
-              className="w-10 h-10 flex items-center justify-center rounded-full bg-pink-700 hover:bg-pink-600 transition"
-            >
-              <FaFacebookF />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 flex items-center justify-center rounded-full bg-pink-700 hover:bg-pink-600 transition"
-            >
-              <FaInstagram />
-            </a>
-            <a
-              href="#"
-              className="w-10 h-10 flex items-center justify-center rounded-full bg-pink-700 hover:bg-pink-600 transition"
-            >
-              <FaTwitter />
-            </a>
-          </div>
         </div>
-      </div>
-
-      {/* Bottom Line */}
-      <div className="border-t border-pink-700 mt-12 pt-6 text-center text-gray-400 text-sm">
-        © {new Date().getFullYear()} Mort Garages India. All rights reserved.
-      </div>
-    </footer>
-  );
+      </footer>
+  )
 }
