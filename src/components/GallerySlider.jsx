@@ -3,7 +3,8 @@ import React, { useState } from "react";
 import "keen-slider/keen-slider.min.css";
 import { useKeenSlider } from "keen-slider/react";
 import { motion } from "framer-motion";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+
+import { FaArrowLeft, FaArrowRight } from "react-icons/fa";
 
 /** Use public paths (React/Vite/Next serve /public at root) */
 const gallery = [
@@ -94,14 +95,14 @@ export default function GallerySlider() {
         onClick={() => instanceRef.current?.prev()}
         className="absolute top-1/2 left-6 -translate-y-1/2 bg-white/10 hover:bg-white/20 p-3 rounded-full backdrop-blur transition"
       >
-        <ChevronLeft className="w-6 h-6 text-white" />
+        <FaArrowLeft className="w-6 h-6 text-white" />
       </button>
       <button
         aria-label="Next"
         onClick={() => instanceRef.current?.next()}
         className="absolute top-1/2 right-6 -translate-y-1/2 bg-white/10 hover:bg-white/20 p-3 rounded-full backdrop-blur transition"
       >
-        <ChevronRight className="w-6 h-6 text-white" />
+        <FaArrowRight className="w-6 h-6 text-white" />
       </button>
 
       {/* Dots */}
